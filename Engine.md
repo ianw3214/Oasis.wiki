@@ -4,14 +4,14 @@
 Each game should instantiate the engine somewhat similarly, differing in just the initial state that is created.
 
 ```c++
-QcE engine;
-engine.createWindow("name", 500, 500, false);
-engine.setState(std::make_unique<testState>());
+QcEngine::createWindow("GMD", 1280, 720, false, NULL);
+QcEngine::setRates(60, 44);
+QcEngine::setState(std::make_unique<Game>());
 
-while (engine.isRunning()) {
-	engine.update();
-	engine.render();
+while (QcEngine::isRunning()) {
+	QcEngine::update();
 }
+
 ```
 
 Most SDL initialization is done in the engine constructor and cleanup is done in the destructor, so there is no need to worry about it in the game code.
@@ -22,6 +22,8 @@ The setState function sets the initial state to be run by the engine. The states
 The **setRates** function takes 2 integers as arguments to change the tick rates of the game. The first argument determines the new update tick rate, and the second determines the render tick rate. If they are set to negative values, the tick rates will remain unchanged.
 
 # Implementation
+
+The Engine is a singleton class, so we never have to actually instantiate an Engine.
 
 The Engine class contains an instance of a **StateManager**, which handles all state logic including initialization, cleanup, updates, transitions etc. The *isRunning*, *update*, and *render* functions are just wrapper calls around the respective functions in the StateManager class.
 
