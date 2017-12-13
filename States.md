@@ -38,3 +38,15 @@ void renderGameObject(GameObject& obj) const;
 // camera positions and game object positions
 void renderGameObject(GameObject& obj, int camX, int camY) const;
 ```
+
+### Text
+
+There are some basic methods to create text within the state class. First, the *createFont* function will initialize a font to be used later to create a text texture:
+```c++
+void createFont(const std::string& name, const std::string& path, int size) const;
+```
+Then, the *getTextTexture* function will return an *SDL_Texture* created from a previously initialized font:
+```c++
+SDL_Texture * getTextTexture(const std::string& text, const std::string font, SDL_Color colour) const;
+```
+The SDL_Texture that was returned can be used to initialize a Texture object to easily handle things like alpha / colour modulation etc...
