@@ -28,3 +28,20 @@ The Engine is a singleton class, so we never have to actually instantiate an Eng
 The Engine class contains an instance of a **StateManager**, which handles all state logic including initialization, cleanup, updates, transitions etc. The *isRunning*, *update*, and *render* functions are just wrapper calls around the respective functions in the StateManager class.
 
 Most of the other parts of the engine is just to abstract away the more low level SDL calls.
+
+***
+
+# Gettings Started
+
+First include the necessary include files, including the SDL headers in the project.
+
+Then, link against the library as well as the SDL libraries.
+
+Finally, add the following libs as additional dependencies
+
+QcEngine.lib  
+SDL2.lib  
+SDL2main.lib  
+SDL2_ttf.lib  
+OpenAL32.lib  
+Ws2_32.lib
