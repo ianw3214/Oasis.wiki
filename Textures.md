@@ -25,3 +25,25 @@ enum TextureType {
 ```
 
 Also, the *loadTexture* functions all return a handle to the reference loaded into the handler, so that the user can easily manage and modify the textures that are loaded.
+
+## Text
+
+There are some basic methods to create text within the state class. First, the *createFont* function will initialize a font to be used later to create a text texture:
+```c++
+void createFont(const std::string& name, const std::string& path, int size) const;
+```
+Then, the *getTextTexture* function will return an *SDL_Texture* created from a previously initialized font:
+```c++
+SDL_Texture * getTextTexture(const std::string& text, const std::string font, SDL_Color colour) const;
+```
+The SDL_Texture that was returned can be used to initialize a Texture object to easily handle things like alpha / colour modulation etc...
+
+## Changing States
+
+There are basic methods to change the state of the engine from within a state itself. The states are held in a stack, so the functions are designed around that implmentation:
+
+```c++
+void changeState(std::unique_ptr<State> state);
+void addState(std::unique_ptr<State> state);
+void quitTopState();
+```
