@@ -23,7 +23,11 @@ public:
 };
 ```
 
-Additionally, the state provides some methods to interact with any GameObject that might be in the state, namely the following functions:
+***
+
+## Additional Functions
+
+The state class also provides some methods to interact with any GameObject that might be in the state, namely the following functions:
 
 ```c++
 // updates the provided game object with the 
