@@ -37,13 +37,3 @@ Then, the *getTextTexture* function will return an *SDL_Texture* created from a 
 SDL_Texture * getTextTexture(const std::string& text, const std::string font, SDL_Color colour) const;
 ```
 The SDL_Texture that was returned can be used to initialize a Texture object to easily handle things like alpha / colour modulation etc...
-
-## Changing States
-
-There are basic methods to change the state of the engine from within a state itself. The states are held in a stack, so the functions are designed around that implmentation:
-
-```c++
-void changeState(std::unique_ptr<State> state);
-void addState(std::unique_ptr<State> state);
-void quitTopState();
-```
