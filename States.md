@@ -23,6 +23,8 @@ public:
 };
 ```
 
+The State class has an integer named **delta**. This value contains the difference in time between each update, and can be used in any time sensitive calculations used by the game. There aren't any wrapper functions around it, so it should be directly read from but the game state should never directly modify this variable. This rule isn't enforced so it is something to be careful of.
+
 ***
 
 ## Additional Functions
