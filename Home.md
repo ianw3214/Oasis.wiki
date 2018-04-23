@@ -1,7 +1,5 @@
 Welcome to the QcEngine wiki!
 
-[[Engine|Engine]]
+The [[Engine|Engine]] docs are a good place to start.
 
-[[States|States]]
-
-[[Input|Input]]
+The [[States|States]] contain most of the content for development.
