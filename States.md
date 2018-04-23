@@ -1,5 +1,3 @@
-# States
-
 States are the backbone of the engine, they determine all of the logic in the actual game. There is a base class that every state should extend so it can be stored in the StateManager.
 
 The StateManager class should never be directly handled by the user, every function is wrapped in some call from where it should be used. The base State class provides all the methods needed to change states, namely the changeState, addState, quitTopState, and exit functions.
