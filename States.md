@@ -46,3 +46,13 @@ void renderGameObject(GameObject& obj) const;
 // camera positions and game object positions
 void renderGameObject(GameObject& obj, int camX, int camY) const;
 ```
+
+## Changing States
+
+There are basic methods to change the state of the engine from within a state itself. The states are held in a stack, so the functions are designed around that implmentation:
+
+```c++
+void changeState(std::unique_ptr<State> state);
+void addState(std::unique_ptr<State> state);
+void quitTopState();
+```
