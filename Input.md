@@ -31,10 +31,11 @@ int getMouseX() const;
 int getMouseY() const;
 ```
 
-**getMousePressed** returns true if the mouse is pressed at the exact same frame that the function was called, and false otherwise.
+**leftMousePressed** returns true if the left mouse button is pressed at the exact same frame that the function was called, and false otherwise.
 
 ```c++
-bool getMousePressed() const;
+bool leftMousePressed() const;
+bool rightMousePressed() const;
 ```
 
 **getMouseReleased** returns true if the mouse is released at the exact same frame that the function was called, and false otherwise.
