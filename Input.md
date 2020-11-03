@@ -1,3 +1,5 @@
+# *THIS PAGE IS OUTDATED*
+
 From within a State, there are some basic functions that provide an interface to user input. 
 
 **showCursor** takes a boolean parameter and shows/hides the cursor depending on the parameter.
