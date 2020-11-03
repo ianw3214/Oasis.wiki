@@ -1,3 +1,5 @@
+# *THIS PAGE IS OUTDATED*
+
 Textures are handled in states via a central id system managed by the engine. There are some basic methods to interact with this system build into the State class itself.
 
 The **getTexture** method returns the texture associated with the specified id in the parameter.
