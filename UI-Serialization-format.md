@@ -10,6 +10,7 @@ the <data...> field depends on the type of the UI entry, the engine currently su
 |Background|borderwidth,background-colour(r\|g\|b),border-colour(r\|g\|b)|
 |Text|text,colour(r\|g\|b),font|
 |Texture|texture-path|
+|Dynamic text|format-string,colour(r\|g\|b),font|
 
 Some useful references for integer representations of enums can be found here
 
