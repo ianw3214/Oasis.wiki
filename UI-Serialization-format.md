@@ -1,5 +1,3 @@
-- Currently no white space trimming is implemented so there must be no white spaces after commas
-
 The format of a UI entry is as follows:
 > name,width,height,anchor,x-offset,y-offset,parent,type,<data...>
 
