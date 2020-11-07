@@ -24,6 +24,8 @@ Some useful references for integer representations of enums can be found here
 |1|BACKGROUND|
 |2|TEXT|
 |3|TEXTURE|
+|4|DYNAMIC TEXT|
+|5|BUTTON|
 
 |Int|UIAnchor|
 |---|---|
