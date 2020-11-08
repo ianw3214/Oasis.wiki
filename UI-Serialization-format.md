@@ -9,6 +9,8 @@ the <data...> field depends on the type of the UI entry, the engine currently su
 |Text|text,colour(r\|g\|b),font|
 |Texture|texture-path|
 |Dynamic text|format-string,colour(r\|g\|b),font|
+|Button|texture-path,hover-texture-path,event_name|
+|Animated Texture|texture-path,frame-width,frame-height,num-frames,fps|
 
 Some useful references for integer representations of enums can be found here
 
@@ -26,6 +28,7 @@ Some useful references for integer representations of enums can be found here
 |3|TEXTURE|
 |4|DYNAMIC TEXT|
 |5|BUTTON|
+|6|ANIMATED TEXTURE|
 
 |Int|UIAnchor|
 |---|---|
